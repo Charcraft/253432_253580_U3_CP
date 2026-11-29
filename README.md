@@ -115,6 +115,8 @@ el árbol queda balanceado de forma natural.
 
 ## Documentos
 
-- `253432_253580_U3_CP.pdf`: informe técnico.
-- `docs/Guion_Exposicion_253432_253580.pdf`: guion de exposición y reparto.
-- `docs/`: versiones editables en Word.
+- `253432_253580_U3_CP.pdf`: informe técnico en la plantilla oficial de la
+  materia (datos generales, enunciado, análisis y diseño, diagramas,
+  codificación, ejecución y enlace al repositorio).
+- `Guion_Exposicion_253432_253580.pdf`: guion de exposición y reparto.
+- Los archivos `.docx` son las versiones editables en Word.
